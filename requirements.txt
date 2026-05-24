@@ -1,0 +1,5 @@
+ultralytics>=8.3.0
+opencv-python
+lapx
+# For audio alerts (Phase 4, but good to have)
+playsound==1.2.2
