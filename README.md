@@ -331,3 +331,5 @@ This project is developed as part of an academic submission. All rights reserved
 <p align="center">
   <i>Built with ❤️ for safer roads using Computer Vision and Deep Learning</i>
 </p>
+#   A n i m a l _ D e t e c t i o n _ O n _ R o a d  
+ 
